@@ -43,6 +43,12 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
+En macOS, si XGBoost falla al cargar por `libomp.dylib`, instalar el runtime de OpenMP:
+
+```bash
+brew install libomp
+```
+
 3. Confirmar que el Excel SATsum está en:
 
 `data/raw/SATsum_diaria_serie_completa_2dr_zee_caribbean_2026-11-20_1632.xlsx`
@@ -52,6 +58,15 @@ python -m pip install -r requirements.txt
 `notebooks/entrenamiento_satsum.ipynb`
 
 5. Revisar salidas en `outputs/{models,metrics,figures,forecasts}/`.
+
+### Análisis exploratorio ERA5
+
+El notebook `notebooks/analisis_exploratorio_era5.ipynb` inventaría el GRIB y evalúa asociaciones por rezago/horizonte, redundancia entre predictores y una comparación temporal exploratoria SATsum-only frente a SATsum+ERA5. Espera encontrar los datos originales junto al repositorio:
+
+- `../data/raw/era5/data.grib`
+- `../data/SATsum_diaria_serie_completa_2dr_zee_caribbean_2026-11-20_1632 (1).xlsx`
+
+El GRIB se procesa en streaming y no se modifica. Las tablas y figuras se escriben en `outputs/metrics/` y `outputs/figures/`. La comparación se restringe a las fechas completas compartidas y no debe considerarse evidencia concluyente de mejora: la cobertura ERA5 disponible es mucho más corta que la serie SATsum.
 
 ## Cómo funciona (resumen)
 
