@@ -2,6 +2,12 @@
 
 Prototipo de **alerta temprana** de sargazo en el Caribe mexicano: entrenamos modelos de machine learning con series históricas para pronosticar biomasa regional a horizontes.
 
+## Prototipo histórico — HackMaya
+
+Esta rama (`main`) es la **línea de desarrollo activa** de Sargazo Alert.
+
+El prototipo original presentado en el hackathon HackMaya se conserva en la rama [hackmaya/v0](https://github.com/cyrt-dev/sargazoAlert/tree/hackmaya/v0). El snapshot de la presentación está identificado con el tag [v0.0.0-hackmaya](https://github.com/cyrt-dev/sargazoAlert/releases/tag/v0.0.0-hackmaya).
+
 ## Qué es este proyecto
 
 Sargazo Alert busca anticipar condiciones de sargazo a partir de datos satelitales e información meteorológica/oceanográfica, para que una app pueda mostrar una señal temprana a residentes, turismo y equipos de respuesta.
